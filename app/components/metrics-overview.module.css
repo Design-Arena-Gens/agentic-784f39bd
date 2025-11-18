@@ -1,0 +1,96 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  gap: 18px;
+}
+
+.metricBlock {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 16px;
+  color: #0f2f60;
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0.7;
+}
+
+.primaryValue {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-top: 6px;
+  display: block;
+}
+
+.progressBar {
+  margin-top: 12px;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(15, 47, 96, 0.12);
+  overflow: hidden;
+}
+
+.progressBar div {
+  height: 100%;
+  background: linear-gradient(90deg, #1c6dd0, #3db4ff);
+}
+
+.pipeline {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.pipelineItem {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+.pipelineItem strong {
+  font-size: 1.6rem;
+  color: #1c6dd0;
+}
+
+.resetButton {
+  grid-column: span 2;
+  align-self: start;
+  background: #1c6dd0;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resetButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(28, 109, 208, 0.24);
+}
+
+@media (max-width: 900px) {
+  .wrapper {
+    grid-template-columns: 1fr;
+  }
+  .pipeline,
+  .resetButton {
+    grid-column: span 1;
+  }
+  .pipeline {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+}

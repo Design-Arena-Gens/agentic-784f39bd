@@ -1,0 +1,79 @@
+.wrapper {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 24px 48px rgba(15, 47, 96, 0.08);
+  padding: 28px;
+  margin-block: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.searchBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.searchBlock label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #2e3c54;
+}
+
+.searchBlock input {
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(35, 77, 122, 0.18);
+  font-size: 1rem;
+  background: #f9fbff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchBlock input:focus {
+  outline: none;
+  border-color: #1c6dd0;
+  box-shadow: 0 0 0 3px rgba(28, 109, 208, 0.18);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.control label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #2e3c54;
+}
+
+.control select {
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(35, 77, 122, 0.18);
+  background: #f9fbff;
+  font-size: 0.95rem;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4.5 6L8 9.5L11.5 6' stroke='%231c6dd0' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+
+.control select:focus {
+  outline: none;
+  border-color: #1c6dd0;
+  box-shadow: 0 0 0 3px rgba(28, 109, 208, 0.18);
+}
+
+@media (max-width: 720px) {
+  .wrapper {
+    padding: 20px;
+  }
+}

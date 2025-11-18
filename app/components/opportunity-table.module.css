@@ -1,0 +1,146 @@
+.wrapper {
+  background: white;
+  border-radius: 22px;
+  padding: 12px 12px 20px;
+  box-shadow: 0 35px 70px rgba(12, 42, 92, 0.12);
+  overflow: hidden;
+}
+
+.wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.wrapper thead {
+  background: rgba(10, 37, 82, 0.04);
+}
+
+.wrapper th,
+.wrapper td {
+  text-align: left;
+  padding: 18px;
+  vertical-align: top;
+  font-size: 0.95rem;
+}
+
+.wrapper th {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(19, 34, 56, 0.7);
+}
+
+.wrapper tr + tr {
+  border-top: 1px solid rgba(10, 37, 82, 0.08);
+}
+
+.platformCell {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.platformCell p {
+  margin: 0;
+  color: rgba(19, 34, 56, 0.74);
+  line-height: 1.4;
+}
+
+.platformName {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.daScore {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1c6dd0;
+}
+
+.badgeStack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.badgeStack span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: rgba(28, 109, 208, 0.12);
+  color: #1c6dd0;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.costBadge,
+.difficultyBadge {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: rgba(10, 37, 82, 0.08);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.difficultyBadge {
+  background: rgba(47, 155, 88, 0.12);
+  color: #278053;
+}
+
+.actionStack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.statusSelect {
+  border: 1px solid rgba(28, 109, 208, 0.2);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+}
+
+.statusBullet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.actionStack a {
+  color: #1c6dd0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.actionStack a:hover {
+  text-decoration: underline;
+}
+
+.emptyState {
+  background: white;
+  border-radius: 22px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 35px 70px rgba(12, 42, 92, 0.12);
+}
+
+.emptyState h3 {
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .wrapper {
+    overflow-x: auto;
+  }
+  .wrapper table {
+    min-width: 920px;
+  }
+}
